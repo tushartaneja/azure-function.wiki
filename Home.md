@@ -1,1 +1,1 @@
-Welcome to the azure-function wiki!
+Welcome to the azure-function wiki! - Test
